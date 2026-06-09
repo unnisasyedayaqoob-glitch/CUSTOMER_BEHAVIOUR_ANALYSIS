@@ -1,0 +1,48 @@
+# Customer Shopping Behavior Analysis
+
+## Project Overview
+This project analyzes customer shopping behavior to identify purchasing patterns, customer segments, and business insights that can help improve sales and customer engagement.
+
+## Objectives
+- Understand customer purchasing behavior
+- Identify high-value customers
+- Analyze spending patterns
+- Generate business insights using data analysis and visualization
+
+## Tools Used
+- Python
+- SQL
+- Power BI
+- Jupyter Notebook
+
+## Dataset
+The dataset contains customer purchase information including:
+- Customer ID
+- Purchase History
+- Product Details
+- Shopping Preferences
+- Customer Behavior Metrics
+
+## Project Files
+- customer_shopping_behavior.csv – Dataset
+- CUSTOMER_BEHAVIOUR_SQL.SQL – SQL Queries
+- Customer_Behaviour.ipynb – Python Analysis
+- customer_behavior_POWER BI.pbix – Power BI Dashboard
+- Business Problem Document.pdf – Business Requirements
+- Customer Shopping Behavior Analysis.pdf – Project Report
+
+## Key Insights
+- Identified top-performing customer segments
+- Analyzed purchase frequency and customer retention
+- Evaluated customer spending patterns
+- Generated actionable business recommendations
+
+## Dashboard Features
+- Sales Overview
+- Customer Segmentation
+- Purchase Trends
+- Interactive Filters and Visualizations
+
+## Author
+SYEDA YAQOOB UNNISA
+Data Analyst | SQL | Python | Excel | Power BI | Tableau
